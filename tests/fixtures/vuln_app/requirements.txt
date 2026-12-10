@@ -1,0 +1,2 @@
+requests==2.19.0  # old version with known CVEs
+flask>=2.0
